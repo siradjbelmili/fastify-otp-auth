@@ -1,0 +1,29 @@
+{
+  "name": "fastify-otp-auth",
+  "version": "1.0.0",
+  "description": "Production-style phone OTP login for Fastify: hashed codes, attempt limits, rate limiting and rotating refresh tokens with reuse detection.",
+  "type": "module",
+  "main": "dist/app.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "fastify": "^5.6.1",
+    "jose": "^6.1.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  },
+  "keywords": ["fastify", "otp", "auth", "jwt", "refresh-token", "sms", "typescript"],
+  "author": "Siradj Belmili (https://siradjbelmili.github.io)",
+  "license": "MIT"
+}
